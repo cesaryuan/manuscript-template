@@ -1006,10 +1006,9 @@
   </w:style>
   <w:style w:type="character" w:styleId="af">
     <w:name w:val="Hyperlink" />
-    <w:basedOn w:val="ad" />
+    <w:basedOn w:val="a1" />
     <w:uiPriority w:val="99" />
     <w:rPr>
-      <w:rFonts w:ascii="Times New Roman" w:eastAsia="宋体" w:hAnsi="Times New Roman" />
       <w:color w:val="156082" w:themeColor="accent1" />
     </w:rPr>
   </w:style>
