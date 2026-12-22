@@ -1286,6 +1286,7 @@
       <w:outlineLvl w:val="9" />
     </w:pPr>
     <w:rPr>
+      <w:rFonts w:eastAsia="宋体" />
       <w:b w:val="0" />
       <w:sz w:val="24" />
       <w:szCs w:val="24" />
@@ -1310,6 +1311,7 @@
       <w:outlineLvl w:val="9" />
     </w:pPr>
     <w:rPr>
+      <w:rFonts w:eastAsia="宋体" />
       <w:b w:val="0" />
       <w:sz w:val="24" />
       <w:szCs w:val="24" />
@@ -1326,6 +1328,72 @@
         <w:numId w:val="0" />
       </w:numPr>
       <w:ind w:leftChars="450" w:left="450" />
+    </w:pPr>
+  </w:style>
+  <!-- Give deep TOC fields addressable styles with the same indentation progression as level 4. -->
+  <w:style w:type="paragraph" w:styleId="TOC5">
+    <w:name w:val="toc 5" />
+    <w:basedOn w:val="a" />
+    <w:next w:val="a" />
+    <w:autoRedefine />
+    <w:uiPriority w:val="99" />
+    <w:pPr>
+      <w:numPr>
+        <w:numId w:val="0" />
+      </w:numPr>
+      <w:ind w:leftChars="600" w:left="600" />
+    </w:pPr>
+  </w:style>
+  <w:style w:type="paragraph" w:styleId="TOC6">
+    <w:name w:val="toc 6" />
+    <w:basedOn w:val="a" />
+    <w:next w:val="a" />
+    <w:autoRedefine />
+    <w:uiPriority w:val="99" />
+    <w:pPr>
+      <w:numPr>
+        <w:numId w:val="0" />
+      </w:numPr>
+      <w:ind w:leftChars="750" w:left="750" />
+    </w:pPr>
+  </w:style>
+  <w:style w:type="paragraph" w:styleId="TOC7">
+    <w:name w:val="toc 7" />
+    <w:basedOn w:val="a" />
+    <w:next w:val="a" />
+    <w:autoRedefine />
+    <w:uiPriority w:val="99" />
+    <w:pPr>
+      <w:numPr>
+        <w:numId w:val="0" />
+      </w:numPr>
+      <w:ind w:leftChars="900" w:left="900" />
+    </w:pPr>
+  </w:style>
+  <w:style w:type="paragraph" w:styleId="TOC8">
+    <w:name w:val="toc 8" />
+    <w:basedOn w:val="a" />
+    <w:next w:val="a" />
+    <w:autoRedefine />
+    <w:uiPriority w:val="99" />
+    <w:pPr>
+      <w:numPr>
+        <w:numId w:val="0" />
+      </w:numPr>
+      <w:ind w:leftChars="1050" w:left="1050" />
+    </w:pPr>
+  </w:style>
+  <w:style w:type="paragraph" w:styleId="TOC9">
+    <w:name w:val="toc 9" />
+    <w:basedOn w:val="a" />
+    <w:next w:val="a" />
+    <w:autoRedefine />
+    <w:uiPriority w:val="99" />
+    <w:pPr>
+      <w:numPr>
+        <w:numId w:val="0" />
+      </w:numPr>
+      <w:ind w:leftChars="1200" w:left="1200" />
     </w:pPr>
   </w:style>
   <w:style w:type="paragraph" w:styleId="TOC1">
