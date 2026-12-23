@@ -1229,9 +1229,9 @@
     <w:pPr>
       <w:spacing w:after="0" />
     </w:pPr>
+    <!-- Do not override cell paragraph sizes (e.g. 式中 / Body Text) when Word strips Normal's default sz on save. -->
     <w:rPr>
       <w:rFonts w:ascii="Times New Roman" w:eastAsia="宋体" w:hAnsi="Times New Roman" />
-      <w:sz w:val="21" />
     </w:rPr>
     <w:tblPr />
   </w:style>
@@ -1271,7 +1271,8 @@
   </w:style>
   <w:style w:type="paragraph" w:styleId="TOC2">
     <w:name w:val="toc 2" />
-    <w:basedOn w:val="2" />
+    <!-- Keep TOC levels independent of Heading 1-3 overrides such as centering or sizing. -->
+    <w:basedOn w:val="a" />
     <w:next w:val="a" />
     <w:autoRedefine />
     <w:uiPriority w:val="39" />
@@ -1294,7 +1295,7 @@
   </w:style>
   <w:style w:type="paragraph" w:styleId="TOC3">
     <w:name w:val="toc 3" />
-    <w:basedOn w:val="3" />
+    <w:basedOn w:val="a" />
     <w:next w:val="a" />
     <w:autoRedefine />
     <w:uiPriority w:val="39" />
@@ -1398,7 +1399,7 @@
   </w:style>
   <w:style w:type="paragraph" w:styleId="TOC1">
     <w:name w:val="toc 1" />
-    <w:basedOn w:val="1" />
+    <w:basedOn w:val="a" />
     <w:next w:val="a" />
     <w:autoRedefine />
     <w:uiPriority w:val="39" />
@@ -1414,6 +1415,8 @@
       <w:outlineLvl w:val="9" />
     </w:pPr>
     <w:rPr>
+      <w:rFonts w:eastAsia="黑体" />
+      <w:b />
       <w:sz w:val="24" />
       <w:szCs w:val="24" />
     </w:rPr>
